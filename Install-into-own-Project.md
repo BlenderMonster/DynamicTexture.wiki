@@ -20,7 +20,7 @@ How you organize your project is up to you. You should be able to easily adopt t
                     video
                         Catburglar.avi
 
-(Coming soon:) I published that as GIT repository for your reference. You can clone or download the demo project.
+(Coming soon:) I published the structure and files as GIT repository for your reference. You can clone or download the [demo branch](https://github.com/BlenderMonster/DynamicTexture/tree/demo).
 
 ## Adding DynamicTexture
 
