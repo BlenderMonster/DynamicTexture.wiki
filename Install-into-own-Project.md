@@ -2,7 +2,7 @@
 
 Basically you need to ensure DynamicTexture and it's dependencies are in the python search path.
 
-To do so I suggest to install the [PythonFolderLinkerAddon](https://github.com/BlenderMonster/PythonFolderLinkerAddon)into your Blender. You do not need it can help you organizing your Python search path.
+To do so I suggest to install the [PythonFolderLinkerAddon](https://github.com/BlenderMonster/PythonFolderLinkerAddon) into your Blender. You do not need it can help you organizing your Python search path.
 
 ## Create your own project
 How you organize your project is up to you. You should be able to easily adopt this manual to your project setup. This guide uses following structure:
@@ -103,7 +103,7 @@ Ensure your object has a material and a texture and is unwrapped (edit mode + <k
  * add a property called `image` of type `String` with value `../asset/image/colorGrid.png`
  * start the game and press <kbd>space</kbd>
 
-See 
+### More usecases 
  * [Setup Image](https://github.com/BlenderMonster/DynamicTexture/wiki/Setup---Image)
  * [Setup Video](https://github.com/BlenderMonster/DynamicTexture/wiki/Setup-video)
  * the demo file from github
