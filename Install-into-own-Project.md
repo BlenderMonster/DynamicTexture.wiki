@@ -26,7 +26,7 @@ How you organize your project is up to you. You should be able to easily adopt t
 
 You want to add Dynamic Texture. You copy/clone it to folder `project/libraries`. When using git you can create a submodule as `libraries/DynamicTexture`.
 
-    git submodule https://github.com/BlenderMonster/DynamicTexture.git libraries/DynamicTexture
+    git submodule add https://github.com/BlenderMonster/DynamicTexture.git libraries/DynamicTexture
 
 (There are alternative ways to get a copy of DynamicTexture to this folder).
 
@@ -34,7 +34,7 @@ You want to add Dynamic Texture. You copy/clone it to folder `project/libraries`
 
 DynamicTexture requires MBGE to run. So we cope/clone MBGE  to folder `project/libraries`. When using git you can create a submodule as `libraries/MBGE`.
 
-    git submodule https://github.com/BlenderMonster/MBGE.git libraries/MBGE
+    git submodule add https://github.com/BlenderMonster/MBGE.git libraries/MBGE
 
 (There are alternative ways to get a copy of MBGE to this folder).
 
